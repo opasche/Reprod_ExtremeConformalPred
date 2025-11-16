@@ -1,0 +1,65 @@
+# Specific
+z_*
+tmp_*
+debug_*
+.vscode
+deprecated/
+data/Switzerland/data_CH/**
+Results/**
+# !data/Switzerland/data_CH/Discharges_all.csv
+# !data/Switzerland/data_CH/Discharges_info_merged.csv
+saves/GBEX/Switzerland/gbex_train.rds
+saves/EGAM/Switzerland/egam_train.rds
+saves/EXQAR/Switzerland/exqar_train.rds
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+
+# History files
+.Rhistory
+.Rapp.history
+
+# Session Data files
+.RData
+.Rdata
+
+# User-specific files
+.Ruserdata
+
+# Example code in package build process
+*-Ex.R
+
+# Output files from R CMD build
+/*.tar.gz
+
+# Output files from R CMD check
+/*.Rcheck/
+
+# RStudio files
+.Rproj.user
+.Rproj.user/
+.positai
+.quarto
+
+# produced vignettes
+vignettes/*.html
+vignettes/*.pdf
+
+# OAuth2 token, see https://github.com/hadley/httr/releases/tag/v0.3
+.httr-oauth
+
+# knitr and R markdown default cache directories
+*_cache/
+/cache/
+
+# Temporary files created by R markdown
+*.utf8.md
+*.knit.md
+
+# R Environment Variables
+.Renviron
+
+.DS_Store
+
+
