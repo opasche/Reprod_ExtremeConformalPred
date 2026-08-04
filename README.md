@@ -2,22 +2,22 @@
 
 This supplementary material repository contains code, data, instructions and reproducible results from the article:
 
-> Pasche, O. C., Lam, H., and Engelke, S. (2025). "Extreme Conformal Prediction: Reliable Intervals for High-Impact Events." <i>ArXiv Preprint</i> 2505.08578. https://doi.org/10.48550/arXiv.2505.08578 
+> Pasche, O. C., Lam, H., and Engelke, S. (2026). "Extreme Conformal Prediction: Reliable Intervals for High-Impact Events." <i>Extremes</i> 29(2), 129–155. https://doi.org/10.1007/s10687-026-00536-9
 
+- Published article: [doi:10.1007/s10687-026-00536-9](https://doi.org/10.1007/s10687-026-00536-9) ([PDF](https://link.springer.com/content/pdf/10.1007/s10687-026-00536-9.pdf)). 
 - Preprint: [ArXiv:2505.08578](https://arxiv.org/abs/2505.08578) ([PDF](https://arxiv.org/pdf/2505.08578)). 
 
 
 ## ExtremeConformal Package
 
 An open-source R package implementation of the proposed methods, named `ExtremeConformal`, is available in open access ([source code](https://github.com/opasche/ExtremeConformal), [documentation](https://opasche.github.io/ExtremeConformal/)), which is the recommended tool to apply the methodology to new problems. 
-Its latest development release can be installed from R with the command:
+The package is published [on CRAN](https://CRAN.R-project.org/package=ExtremeConformal), and its latest release can be installed from R with the command:
 
 ``` R
-# install.packages("devtools")
-devtools::install_github("opasche/ExtremeConformal")
+install.packages("ExtremeConformal")
 ```
 
-Part of its implementation heavily relies on the `ExtremeCI` package, which is also available in open access ([source code](https://github.com/opasche/ExtremeCI), [documentation](https://opasche.github.io/ExtremeCI/)).
+Part of its implementation heavily relies on the `ExtremeCI` package, which is also available in open access ([source code](https://github.com/opasche/ExtremeCI), [documentation](https://opasche.github.io/ExtremeCI/), [CRAN](https://CRAN.R-project.org/package=ExtremeCI)).
 
 
 ## Reproducibility
@@ -25,11 +25,11 @@ Part of its implementation heavily relies on the `ExtremeCI` package, which is a
 On the other hand, this supplementary material repository, [`Reprod_ExtremeConformalPred`](https://github.com/opasche/Reprod_ExtremeConformalPred), provides the code and instructions to reproduce the experiments and results presented in the paper. 
 
 The scripts in this repository have been run with R version 4.4.0, running under Windows 11 x64 (build 22631), to obtain the paper's results.
-For better reproducibility, using version 0.2.0 of the `ExtremeCI` package, and version 0.2.0 of the `ExtremeConformal` package is recommended, which can be installed from GitHub with the following command:
+For better reproducibility, using version 0.2.1 of the `ExtremeCI` package, and version 0.2.2 of the `ExtremeConformal` package is recommended, which can be installed from GitHub with the following command:
 
 ``` R
-remotes::install_github("opasche/ExtremeCI", ref = "v0.2.0")
-remotes::install_github("opasche/ExtremeConformal", ref = "v0.2.0")
+remotes::install_github("opasche/ExtremeCI", ref = "v0.2.1")
+remotes::install_github("opasche/ExtremeConformal", ref = "v0.2.2")
 ```
 
 A local copy of the main functions from the `ExtremeConformal` package is also included in this repository, in the `./R/ExtremeConformal_localcopy.R` file, for convenience.
@@ -63,7 +63,7 @@ It will be made available in the future as a Zenodo release.
 In the meantime, it is available for download on [the 'EQRN_Results' repository](https://github.com/opasche/EQRN_Results/tree/main/data/data_wrangled). 
 Both the stations' metadata and average daily discharge records are expected in `./data/Switzerland/data_CH/`. The metadata include additional information gathered by the authors. 
 
-If you decide to use this version of the dataset, **please cite both the published article about this work (Pasche et al., 2025) and the FOEN source clearly**.
+If you decide to use this version of the dataset, **please cite both the published article about this work (Pasche et al., 2026) and the FOEN source clearly**.
 
 ### Precipitation Data
 
