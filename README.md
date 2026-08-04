@@ -1,6 +1,6 @@
 # Extreme Conformal Prediction Code
 
-This supplementary material repository contains code, data, instructions and reproducible results from the article:
+This supplementary material repository contains code, data, and instructions, for reproducing the results presented in the article:
 
 > Pasche, O. C., Lam, H., and Engelke, S. (2026). "Extreme Conformal Prediction: Reliable Intervals for High-Impact Events." <i>Extremes</i> 29(2), 129–155. https://doi.org/10.1007/s10687-026-00536-9
 
